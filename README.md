@@ -148,10 +148,6 @@ src/
 
 This project is part of the **Build Fast with AI** ecosystem. Want to build apps like this? Check out the [Gen AI Launchpad Course](https://buildfastwithai.com/genai-course?ref=nano-image-app).
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
 ---
 
 **Powered by [Build Fast with AI](https://buildfastwithai.com/genai-course?ref=nano-image-app) 🚀**
